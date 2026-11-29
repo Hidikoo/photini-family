@@ -1,6 +1,6 @@
 # Photini Family — photini.org
 
-![Forensic documentation at the Photini desk — case files, source registers and the evidence chain](hero-forensic-desk.jpg)
+![Forensic documentation at the Photini desk — case files, source registers and the evidence chain](.images/hero-forensic-desk.jpg)
 
 **The public knowledge base of Photini Family** — compliance framework, glossary and legal source register, published in the open as a deliberate accountability choice: public scrutiny exposes blind spots faster than closed-door compliance.
 
