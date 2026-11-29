@@ -1,6 +1,8 @@
 # Photini Family — photini.org
 
-![Forensic documentation at the Photini desk — case files, source registers and the evidence chain](./docs/images/hero-forensic-desk.jpg)
+![Lady Justice redirecting the course while the captain holds the wheel — the principles guide, the human steers](./docs/images/hero-justice-redirecting.png)
+
+*Justice guides → the human steers. Here, the principles set the course; on [Go-Driver](https://github.com/Hidikoo/Photini-Go-Driver), the captain keeps the wheel.*
 
 **The public knowledge base of Photini Family** — compliance framework, glossary and legal source register, published in the open as a deliberate accountability choice: public scrutiny exposes blind spots faster than closed-door compliance.
 
