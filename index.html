@@ -749,6 +749,24 @@ h4, .h4 {
   blockquote { background:none; }
 }
 
+/* Photini additions: paradigm callout + mobile burger nav */
+.paradigm-box { border:1px solid #c9a84c; border-left:4px solid #0a3c36; background:#faf6f0; padding:1.6rem 1.8rem; margin:2.4rem 0; border-radius:2px; }
+.paradigm-box .paradigm-kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.72rem; color:#a08b4a; margin:0 0 .25rem; }
+.paradigm-box .paradigm-title { font-size:1.45rem; color:#0a3c36; margin:0 0 1.1rem; font-weight:600; }
+.paradigm-box .paradigm-img { width:100%; max-width:620px; display:block; margin:0 auto 1.3rem; border:1px solid rgba(10,60,54,.15); }
+.paradigm-box ol { padding-left:1.3rem; }
+.paradigm-box li { margin:.4rem 0; }
+.nav-burger { display:none; }
+.nav-drawer { display:none; }
+@media (max-width: 760px) {
+  .doc-nav .links { display:none; }
+  .nav-burger { display:inline-flex; align-items:center; gap:.4em; background:none; border:1px solid #c9a84c; color:inherit; border-radius:4px; padding:.35em .75em; font:inherit; font-size:.85rem; letter-spacing:.06em; cursor:pointer; }
+  .nav-drawer { display:block; position:fixed; top:0; right:0; z-index:1000; background:#081f1c; color:#fffbf5; width:min(78vw,320px); height:100vh; padding:4rem 1.6rem 1.6rem; transform:translateX(105%); transition:transform .25s ease; box-shadow:-8px 0 24px rgba(0,0,0,.35); }
+  .nav-drawer.open { transform:none; }
+  .nav-drawer a { display:block; color:#fffbf5; text-decoration:none; padding:.75em 0; border-bottom:1px solid rgba(201,168,76,.25); font-size:1.05rem; }
+  .nav-drawer .drawer-close { position:absolute; top:.7rem; right:1rem; background:none; border:none; color:#d4b86a; font-size:1.7rem; cursor:pointer; line-height:1; }
+}
+
 </style>
 </head>
 <body>
@@ -762,8 +780,18 @@ h4, .h4 {
       <a href="#sec-references">References</a>
       <a href="https://photini.family">photini.family</a>
     </div>
+    <button class="nav-burger" id="navBurger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navDrawer">&#9776; Menu</button>
   </div>
 </nav>
+
+<div class="nav-drawer" id="navDrawer" role="dialog" aria-label="Navigation menu">
+  <button class="drawer-close" id="navClose" aria-label="Close menu">&times;</button>
+  <a href="#toc">Contents</a>
+  <a href="#sec-1-preface">Document</a>
+  <a href="#sec-glossary-h">Glossary</a>
+  <a href="#sec-references">References</a>
+  <a href="https://photini.family">photini.family</a>
+</div>
 
 <header class="doc-hero">
   <p class="tagline">Foundation Document · Photini Family &amp; Photini Tech</p>
@@ -775,7 +803,7 @@ h4, .h4 {
 </header>
 
 <div class="doc-layout">
-  <nav class="toc" aria-label="Table of contents"><p class="label toc-head">Contents</p><ol>
+  <nav class="toc" id="toc" aria-label="Table of contents"><p class="label toc-head">Contents</p><ol>
 <li class="toc-2"><a href="#sec-1-preface">1. Preface</a></li>
 <li class="toc-2"><a href="#sec-2-supreme-principles-maslow-aligned-and-human-rights-based">2. Supreme Principles (Maslow-Aligned and Human-Rights-Based)</a></li>
 <li class="toc-3"><a href="#sec-local-vs-international-hierarchy">Local vs International Hierarchy</a></li>
@@ -857,6 +885,24 @@ h4, .h4 {
 <p><em>"Quality, trust, and data integrity with AI hand-in-hand with humans; misinformation is more dangerous than responsible data sharing."</em></p>
 </blockquote>
 <p>This document establishes the ethical spine for all Photini Family systems — legal, organizational, technological, therapeutic, creative, and collaborative. It is a living document: internally binding, publicly transparent, and shaped continuously by new legislation, AI safety research, trauma science, community insight, system audits, and human-rights reporting.</p>
+<hr />
+<div class="paradigm-box">
+<p class="paradigm-kicker">How to read this document</p>
+<p class="paradigm-title">The Photini Organisational Paradigm</p>
+<a href="https://raw.githubusercontent.com/Hidikoo/Photini-Go-Driver/main/docs/images/fig02a-hierarchy-principle-quote.png" target="_blank" rel="noopener"><img class="paradigm-img" src="https://raw.githubusercontent.com/Hidikoo/Photini-Go-Driver/main/docs/images/fig02a-hierarchy-principle-quote.png" alt="The Photini Family Hierarchy Principle — quote card" loading="lazy"></a>
+<p><strong>This is not a certification manual, and not a manifesto.</strong> It is an operational due-diligence and organisational-learning tool, built to surface expectation gaps in child welfare — the cracks between legal mandates, institutional habits, and a child's lived reality.</p>
+<p><strong>The chain, always:</strong> Supreme Principle — the child's right to well-being → expectation gap identified → operational control or human checkpoint → audit log. Every instrument, standard and figure in this document hangs on that chain.</p>
+<p><strong>How principles become decisions:</strong></p>
+<ol>
+<li><em>If</em> a local procedural rule conflicts with a child's documented safety or trauma-recovery need, <em>then</em> pause automated routing, log the norm conflict, <em>and escalate</em> to a qualified human reviewer.</li>
+<li><em>If</em> substance-level performance is not written as a control, <em>then</em> it is treated as a performance-expectation gap — particularly with children — recorded, never assumed away.</li>
+<li><em>If</em> two norms collide, <em>then</em> the better protection wins (UN CRC Article 41), <em>and</em> the collision and its resolution are documented in the audit trail.</li>
+<li><em>If</em> AI output touches a trauma-sensitive or legal context, <em>then</em> AI may surface patterns and structure documentation, but human judgement signs off. Non-negotiable.</li>
+</ol>
+<p><strong>Three pillars:</strong> (1) <strong>Due-diligence culture over box-ticking</strong> — compliance as ongoing inquiry into child-welfare gaps, not static paperwork. (2) <strong>Continuous organisational learning</strong> — audit trails, feedback loops and external critique revise the rules as real-world edge cases emerge. (3) <strong>Humility in high-stakes AI</strong> — in trauma-sensitive and legal contexts, AI assists; transparent human accountability decides.</p>
+<p><strong>Why public by default:</strong> publishing this framework — and sharing future components openly — is a deliberate risk-mitigation and accountability choice: public scrutiny exposes blind spots faster than closed-door compliance.</p>
+</div>
+
 <hr />
 <h2 id="sec-2-supreme-principles-maslow-aligned-and-human-rights-based">2. Supreme Principles (Maslow-Aligned and Human-Rights-Based)</h2>
 <p>These Supreme Principles define the first layer of governance across Photini Family. Every decision, workflow, dataset, user experience, and algorithm must trace back to these values.</p>
@@ -1753,6 +1799,7 @@ h4, .h4 {
 <h2 id="sec-4-iso-standards-integration">4. ISO Standards Integration</h2>
 <p><em>A unified standards map for advocacy, AI, child protection, privacy, and trauma-sensitive practice.</em></p>
 <p>Photini Family treats ISO/IEC standards not as administrative obligations but as practical engineering tools. Compliance is embedded at design level ("Compliance-by-Design"), operational level ("Compliance-in-Use"), and governance level ("Compliance-in-Evolution"). Below are the standards that form Photini Family's core compliance stack. <em>(ISO = the International Organization for Standardization; IEC = the International Electrotechnical Commission — the two bodies that jointly publish these standards.)</em></p>
+<p><em>Standards as mental models, not certification gates:</em> ISO and COSO serve in this document as shared reference vocabularies for organisational awareness, internal controls and continuous learning — especially for smaller teams and collaborators who cannot yet afford formal certification. Photini Family's own certification path is phase-based (Phase 3, investor-funded) and is labelled as such wherever timelines are published.</p>
 <h3 id="sec-4-1-core-security-and-privacy-standards">4.1 Core Security and Privacy Standards</h3>
 <p><strong>ISO/IEC 27001:2022 — Information Security Management <span class="ref" data-ref="ISO-1" tabindex="0" role="button" aria-label="Legal reference: ISO-1">[ISO-1]</span></strong></p>
 <p><em>What it is:</em> the most widely adopted international standard for Information Security Management Systems (ISMS). It specifies requirements for establishing, implementing, maintaining, and continually improving an ISMS, aiming to protect the confidentiality, integrity, and availability of information. The 2022 edition introduces 93 controls grouped into organizational, people, physical, and technological categories (see Annex A: Risk Threshold &amp; Escalation Matrix), covering access control, cryptography, physical security, incident management, cloud services, supplier management, and business continuity.</p>
@@ -3345,6 +3392,16 @@ tip.addEventListener('mouseenter', () => clearTimeout(hideTimer));
 tip.addEventListener('mouseleave', () => { pinned = false; hideTip(); });
 document.addEventListener('click', () => { pinned = false; tip.classList.remove('open'); tip.setAttribute('aria-hidden','true'); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { pinned = false; tip.classList.remove('open'); tip.setAttribute('aria-hidden','true'); } });
+</script>
+<script>
+(function(){
+  var b=document.getElementById('navBurger'),d=document.getElementById('navDrawer'),c=document.getElementById('navClose');
+  if(!b||!d)return;
+  function t(o){d.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+  b.addEventListener('click',function(){t(!d.classList.contains('open'));});
+  if(c)c.addEventListener('click',function(){t(false);});
+  d.addEventListener('click',function(e){if(e.target.tagName==='A')t(false);});
+})();
 </script>
 </body>
 </html>
