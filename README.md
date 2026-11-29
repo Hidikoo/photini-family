@@ -1,6 +1,6 @@
 # Photini Family — photini.org
 
-![Lady Justice redirecting the course while the captain holds the wheel — the principles guide, the human steers](./docs/images/hero-justice-redirecting.png)
+![Lady Justice redirecting the course while the captain holds the wheel — the principles guide, the human steers](./images/hero-justice-redirecting.png)
 
 *Justice guides → the human steers. Here, the principles set the course; on [Go-Driver](https://github.com/Hidikoo/Photini-Go-Driver), the captain keeps the wheel.*
 
