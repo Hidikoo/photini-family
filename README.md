@@ -1,4 +1,4 @@
-# Photini Family — photini.org
+# 🧭 Photini Family — photini.org
 
 ![Lady Justice redirecting the course while the captain holds the wheel — the principles guide, the human steers](./images/hero-justice-redirecting.png)
 
@@ -17,7 +17,7 @@
 ## Links
 
 - 🌐 [photini.family](https://www.photini.family) — main website
-- 🐙 [Photini-Go-Driver](https://github.com/Hidikoo/Photini-Go-Driver) — platform repository
+- 🛡️ [Photini-Go-Driver](https://github.com/Hidikoo/Photini-Go-Driver) — platform repository
 - 📧 [info@photini.org](mailto:info@photini.org)
 
 ---
