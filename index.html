@@ -639,6 +639,9 @@ h4, .h4 {
   background: rgba(10,60,54,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-dark); }
 .doc-nav-inner { max-width: var(--max-width-wide); margin:0 auto; height:60px;
   display:flex; align-items:center; justify-content:space-between; padding:0 var(--space-6); }
+.doc-nav-brand { display:flex; align-items:center; gap:0.6rem; text-decoration:none; color:inherit; }
+.doc-nav-brand img { width:34px; height:34px; object-fit:contain; display:block; transition:transform .3s ease; }
+.doc-nav-brand:hover img { transform:scale(1.1); }
 .doc-nav .links { display:flex; gap:var(--space-6); }
 .doc-nav .links a { font-size:var(--text-xs); letter-spacing:.14em; text-transform:uppercase;
   color:var(--color-text-light-muted); transition:color var(--transition-fast); }
@@ -785,7 +788,9 @@ h4, .h4 {
 
 <nav class="doc-nav">
   <div class="doc-nav-inner">
-    <span class="logo-text">Photini Family</span>
+    <a href="https://photini.family/" class="doc-nav-brand">
+    <img src="./images/photini-logo-color_192px.png" alt="">
+    <span class="logo-text">Photini Family</span></a>
     <div class="links">
       <a href="#sec-1-preface">Document</a>
       <a href="#sec-glossary-h">Glossary</a>
